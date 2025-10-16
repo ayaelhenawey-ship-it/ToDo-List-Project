@@ -1,0 +1,83 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #e6ccff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.zcontainer,
+.contioner {
+    background: #ffffff;
+    box-shadow: 0 0 25px rgba(176, 106, 179, 0.2);
+    border-radius: 18px;
+    padding: 40px 35px;
+    width: 400px;
+    text-align: center;
+    border-top: 5px solid #c26dbc;
+}
+
+h2,
+h1 {
+    color: #8a2be2;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #d279b8;
+    box-shadow: 0 0 5px #d279b8;
+}
+
+button {
+    background: linear-gradient(90deg, #e65baa, #7a42ff);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 3px 10px rgba(226, 80, 160, 0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+a {
+    color: #e65baa;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ==== To-Do List ==== */
+li {
+    background: #fdf4ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(234, 150, 210, 0.2);
+}

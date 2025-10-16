@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do-liste</title>
+    <link rel="stylesheet" href="./stylee.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body> 
+    <div class="contioner">
+        <h1 id="title">To-Do-List</h1>
+        <div class="list-contioner">
+
+            <div class="add-liste"> 
+                <input type="text" id="input" placeholder="Add a task">
+                
+                  <input type="date" id="dueDate">
+                <button id="addinput" onclick="addOrUpdate()">Add</button>
+            </div> 
+            <ul id="todoliste"></ul>
+            <div class="controls"> <input type="text" id="search" placeholder="Search task..." onkeyup="searchTasks()">
+                <select id="filter" onchange="filterTasks()">
+                    <option value="all">All</option>
+                    <option value="done">Completed</option>
+                    <option value="notdone">Not Completed</option>
+                </select>
+                <select id="priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <p id="counter">📋 TOTAL: 0 | ✅ DONE: 0 | ⏳ IN PROGRESS: 0</p>
+                <ul id="taskList"></ul>
+            </div>
+            </div>
+            </div>
+            <script src="./LIST.js"></script>
+</body>
+
+</html>
